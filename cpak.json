@@ -4,7 +4,7 @@
   "name": "Source Control SDK",
   "description": "git, git-lfs and the GitHub CLI for cpak development environments.",
   "version": "1.0.0",
-  "image": "ghcr.io/containerpak/sdk-scm@sha256:84ae7918f702897494bbbf8f3248ed6905b8e8893fb78ae105bd9179593d64fe",
+  "image": "ghcr.io/containerpak/sdk-scm@sha256:7f9ca7423ede32c74ae95d0719ca97b34584433ceefd894891e362789666b99c",
   "binaries": [
     "/usr/bin/git",
     "/usr/bin/git-lfs",
